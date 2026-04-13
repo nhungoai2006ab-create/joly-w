@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joly — Minimal</title>
+    <meta name="description" content="Stop managing software. Let Joly manage your workflows for you." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/css/03_minimal.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-content text-container">
+                <div class="logo-block">
+                    <svg viewBox="0 0 40 40" width="22" height="22">
+                        <circle cx="20" cy="20" r="18" fill="none" stroke="#000" stroke-width="4"/>
+                        <circle cx="20" cy="20" r="6" fill="#000"/>
+                    </svg>
+                    <span class="logo-text">Joly.</span>
+                </div>
+                <nav class="nav-links">
+                    <a href="#how">How it works</a>
+                    <a href="#solutions">Industries</a>
+                    <a href="#contact">Pricing</a>
+                </nav>
+                <div class="nav-actions">
+                    <a href="#contact" class="btn btn-dark">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section" id="how">
+        <div class="container hero-grid reveal">
+            <div>
+                <span class="hero-badge">Autonomous AI Operations</span>
+                <h1 class="hero-title">
+                    Managing flows is <span>effortless</span> with <em class="pill">Joly</em>
+                </h1>
+                <p class="hero-subtitle">Automate repetitive tasks for businesses and individuals. A powerful solution for modern operations.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-dark btn-lg">Start for free</a>
+                    <a href="#solutions" class="btn outline-btn btn-lg">View Solutions</a>
+                </div>
+            </div>
+            <div class="hero-side">
+                <div class="hero-stats">
+                    <div class="stat"><strong>10M+</strong><span>Hours saved</span></div>
+                    <div class="stat"><strong>400M+</strong><span>Tasks done</span></div>
+                    <div class="stat"><strong>250+</strong><span>Partners</span></div>
+                    <div class="stat"><strong>4.8/5</strong><span>Rating</span></div>
+                </div>
+                <div class="hero-panel">
+                    <div class="hero-chat-header">
+                        <div class="hero-chat-dots"><span></span><span></span><span></span></div>
+                        <span>AI Workspace Panel</span>
+                    </div>
+                    <div class="hero-chat-body">
+                        <div style="display: flex; flex-direction: column;">
+                            <div class="hero-chat-message msg-u">Can you automate my reports?</div>
+                            <div class="hero-chat-message msg-a">Absolutely. I'll connect to your data sources and draft the daily summary for your team.</div>
+                        </div>
+                        <div class="hero-chat-input">
+                            <div class="hero-input-box">Ask Joly anything...</div>
+                            <button class="hero-send-btn">→</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="solutions-section" id="solutions">
+        <div class="container">
+            <div class="section-panel reveal">
+                <div class="section-top">
+                    <div class="section-badge">Solutions</div>
+                    <h2 class="section-title">Tailored for your business</h2>
+                    <p class="section-subtitle">Custom AI workflows designed for your specific industry model.</p>
+                </div>
+                <div class="solution-grid">
+                    <article class="solution-card">
+                        <div class="solution-img-box">
+                            <img src="./img/minimal_jelly_capture.png" alt="Capture & route">
+                        </div>
+                        <div class="solution-kicker">Capture</div>
+                        <h4>Capture & route</h4>
+                        <p>No more manual request sorting. Automate data intake effortlessly.</p>
+                    </article>
+                    <article class="solution-card">
+                        <div class="solution-img-box">
+                            <img src="./img/minimal_jelly_automate.png" alt="Automate ops">
+                        </div>
+                        <div class="solution-kicker">Automate</div>
+                        <h4>Automate ops</h4>
+                        <p>Auto-sync CRM and update tasks in real-time across all platforms.</p>
+                    </article>
+                    <article class="solution-card">
+                        <div class="solution-img-box">
+                            <img src="./img/minimal_jelly_measure.png" alt="Measure outcomes">
+                        </div>
+                        <div class="solution-kicker">Measure</div>
+                        <h4>Measure outcomes</h4>
+                        <p>Real-time performance tracking and intelligent reporting at scale.</p>
+                    </article>
+                </div>
+                <div class="solution-proof">
+                    <div>
+                        <p class="testi-text">"This AI system handles 100% of our tedious daily data entry. Our operations time dropped from 4 hours to just 15 minutes."</p>
+                        <span class="testi-author">— Sarah Jenkins, Operations Manager</span>
+                    </div>
+                    <div class="proof-stat">
+                        <strong>-94%</strong>
+                        <span>Ops Effort</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+        <div class="container">
+            <div class="email-card reveal">
+                <h2 class="section-title">Start today.</h2>
+                <p class="section-subtitle">End the chaos. Build the perfect operational machine with Joly.</p>
+                <form class="email-form">
+                    <input class="email-input" type="email" placeholder="Enter your work email" required>
+                    <button class="btn submit-btn">Send Plan</button>
+                </form>
+                <p style="margin-top: 16px; font-size: .8rem; color: rgba(255,255,255,0.3);">100% secure. Absolute privacy commitment.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-minimal">
+        <div class="container footer-content">
+            <div class="footer-logo">Joly.</div>
+            <div>© 2026 Joly AI Agent. All rights reserved.</div>
+            <div style="display: flex; gap: 24px;">
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./src/js/03_minimal.js" defer></script>
+    <script src="./src/js/tracking.js" defer></script>
+</body>
+</html>

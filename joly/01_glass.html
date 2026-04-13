@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Joly - Glass</title>
+    <meta name="description" content="Đừng quản lý phần mềm. Hãy để Joly quản lý quy trình cho bạn." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/css/01_glass.css">
+</head>
+<body>
+    <!-- Background Decor -->
+    <div class="terrain-wrapper">
+        <div class="hill hill-1"></div>
+        <div class="hill hill-2"></div>
+        <div class="hill hill-3"></div>
+    </div>
+    <div class="bubble" style="width:90px;height:90px;top:18%;left:6%;--duration:7s;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,0.95),rgba(210,228,255,0.4)); box-shadow: 0 4px 18px rgba(160,200,240,0.25);"></div>
+    <div class="bubble" style="width:60px;height:60px;top:12%;right:18%;--duration:8s;animation-delay:2s;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,0.95),rgba(210,228,255,0.4));"></div>
+
+    <header class="navbar">
+        <div class="container nav-content">
+            <div style="display: flex; align-items: center; gap: 8px;">
+                <svg viewBox="0 0 40 40" width="34" height="34" style="flex-shrink: 0;">
+                    <defs>
+                        <linearGradient id="jolyGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                            <stop offset="0%" stop-color="#5b5ef4" />
+                            <stop offset="100%" stop-color="#9b7ef8" />
+                        </linearGradient>
+                    </defs>
+                    <g fill="none" stroke="url(#jolyGrad)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M 8 20 C 8 8, 14 5, 20 5 C 26 5, 32 8, 32 20 C 32 26, 26 26, 20 26 C 14 26, 8 26, 8 20 Z" />
+                        <circle cx="15" cy="16" r="2.5" fill="url(#jolyGrad)" stroke="none" />
+                        <circle cx="25" cy="16" r="2.5" fill="url(#jolyGrad)" stroke="none" />
+                        <path d="M 10 26 Q 9 30 12 34 M 15 26 Q 14 30 17 34 M 20 26 Q 19 30 22 34 M 25 26 Q 24 30 27 34 M 30 26 Q 29 30 32 34" />
+                    </g>
+                </svg>
+                <span class="logo-text">Joly.</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#hero">Home</a>
+                <a href="#solutions">Solutions</a>
+                <a href="#cta">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="#cta" class="btn btn-dark">Get Started</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero-section" id="hero">
+        <div class="container hero-grid reveal">
+            <div>
+                <span class="hero-badge">AI WORKFLOW PLATFORM</span>
+                <h1 class="hero-title">
+                    Automate workflows<br>
+                    with Joly.
+                </h1>
+                <p class="hero-subtitle">Joly is an autonomous AI Agent. Ready to connect your disparate tools into a seamless 24/7 workflow.</p>
+                <div class="hero-actions">
+                    <a href="#cta" class="btn btn-dark btn-lg">Start Now</a>
+                    <a href="#industries" class="btn outline-btn btn-lg">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-side">
+                <div class="hero-stats">
+                    <div class="stat"><strong>10M+</strong><span>Hours Saved</span></div>
+                    <div class="stat"><strong>400M+</strong><span>Tasks Finished</span></div>
+                    <div class="stat"><strong>250+</strong><span>Business Owners</span></div>
+                    <div class="stat"><strong>4.8/5</strong><span>Trust Rating</span></div>
+                </div>
+                <div class="hero-panel">
+                    <div class="hero-chat-header">
+                        <div class="hero-chat-dots"><span></span><span></span><span></span></div>
+                        <div class="hero-chat-meta">
+                            <span class="hcl">Joly AI Workspace</span>
+                            <span class="hcm">Flow automation active</span>
+                        </div>
+                        <span class="hcs">Active</span>
+                    </div>
+                    <div class="hero-chat-body">
+                        <div class="hero-chat-messages">
+                            <div class="hm-wrap user">
+                                <div class="hm u"><span class="hm-label">User</span>Can you help me automate my CRM?</div>
+                            </div>
+                            <div class="hm-wrap ai">
+                                <div class="hm a">
+                                    <span class="hm-label">Joly</span>
+                                    Absolutely. Just connect your account, and I'll automate data entry and reporting for you.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-chat-input">
+                            <div class="hero-input-box">Ask Joly anything...</div>
+                            <button class="hero-send-btn">Send</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="demo-section" id="industries">
+        <div class="container">
+            <div class="section-panel reveal">
+                <div class="section-top">
+                    <div class="section-badge">Industry Solutions</div>
+                    <h2 class="section-title">Designed for<br>your business</h2>
+                    <p class="section-subtitle">Customize workflows across every specific sector.</p>
+                </div>
+                <div class="solution-grid">
+                    <article class="solution-card reveal">
+                        <div class="solution-img-box">
+                            <img src="./img/glass_jelly_capture.png" alt="Capture">
+                        </div>
+                        <div class="solution-kicker">Capture</div>
+                        <h4>Capture & Route</h4>
+                        <p>Intelligent data intake and automated routing across all your platforms.</p>
+                    </article>
+                    <article class="solution-card reveal">
+                        <div class="solution-img-box">
+                            <img src="./img/glass_jelly_automate.png" alt="Automate">
+                        </div>
+                        <div class="solution-kicker">Automate</div>
+                        <h4>Automate Ops</h4>
+                        <p>Seamlessly sync your CRM and tasks with high-performance automation.</p>
+                    </article>
+                    <article class="solution-card reveal">
+                        <div class="solution-img-box">
+                            <img src="./img/glass_jelly_measure.png" alt="Measure">
+                        </div>
+                        <div class="solution-kicker">Measure</div>
+                        <h4>Measure Results</h4>
+                        <p>Gain real-time insights with holographic reporting and analytics.</p>
+                    </article>
+                </div>
+                <div class="solution-proof">
+                    <p>This AI system handles 100% of tedious daily data entry, reducing operational time from 4 hours to just 15 minutes.</p>
+                    <div>
+                        <strong>-94%</strong>
+                        <span>Ops Effort</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="cta">
+        <div class="container reveal">
+            <div class="section-top">
+                <div class="section-badge">Contact Us</div>
+                <h2 class="section-title">Start liberating<br>your time.</h2>
+                <p class="section-subtitle">Leave your email to receive a custom automation plan.</p>
+            </div>
+            <div class="email-card">
+                <form class="email-form">
+                    <input class="email-input" type="email" placeholder="Enter your email" required>
+                    <button type="submit" class="btn btn-dark btn-xl">Send Email</button>
+                </form>
+                <p class="email-note">Absolute security commitment. No spam.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-dark">
+        <div class="container footer-bottom">
+            <p>© 2026 Joly AI. All rights reserved. Designed for excellence.</p>
+        </div>
+    </footer>
+    <script src="./src/js/01_glass.js" defer></script>
+    <script src="./src/js/tracking.js" defer></script>
+</body>
+</html>

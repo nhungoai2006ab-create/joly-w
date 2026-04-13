@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Joly - Neural Brain</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./src/css/09_neural.css">
+</head>
+<body>
+
+<!-- Neural Background Canvas replacing the static video -->
+<canvas id="neural-canvas" class="bg-neural"></canvas>
+
+<div class="bg-overlay" aria-hidden="true"></div>
+<div id="pl" aria-hidden="true"></div>
+
+<header class="navbar">
+  <div class="container nav-content">
+    <div style="display:flex;align-items:center;gap:8px">
+      <img src="./img/logo1_clean.png" alt="Logo" width="34" height="34" style="flex-shrink:0;border-radius:8px;object-fit:cover;border:1px solid var(--tech-purple)">
+      <span class="logo-text">Joly.</span>
+    </div>
+    <nav class="nav-links"><a href="#hero">Synapse</a><a href="#solution">Intelligence</a><a href="#cta">Connect</a></nav>
+    <div class="nav-actions"><a href="#solution" class="nav-cta-text">Overview</a><a href="#cta" class="btn btn-dark">Initialize</a></div>
+  </div>
+</header>
+
+<section class="hero-section" id="hero">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="hero-badge">AI WORKFLOW NETWORK</span>
+      <h1 class="hero-title">
+        <span class="hero-title-line">Automate</span>
+        <span class="hero-title-line dynamic"><span class="typed-word grad">daily operations</span></span>
+      </h1>
+      <p class="hero-subtitle">Automate operations, communication, and reporting with ease.</p>
+      <div class="hero-actions">
+        <a href="#cta" class="btn btn-dark btn-lg">Send us your email</a>
+        <a href="#solution" class="btn outline-btn btn-lg">View solutions</a>
+      </div>
+    </div>
+    <div class="hero-side reveal">
+      <div class="hero-stats">
+        <div class="stat"><strong>3x</strong><span>Faster execution</span></div>
+        <div class="stat"><strong>24/7</strong><span>Always running</span></div>
+        <div class="stat"><strong>-70%</strong><span>Manual workload</span></div>
+        <div class="stat"><strong>1 platform</strong><span>Easy visibility</span></div>
+      </div>
+      <div class="hero-panel">
+        <div class="hero-chat-header">
+          <div class="hero-chat-dots"><span></span><span></span><span></span></div>
+          <div class="hero-chat-meta">
+            <span class="hcl">Joly AI Workspace</span>
+            <span class="hcm">Operations automation in progress</span>
+          </div>
+          <span class="hcs">Active Flow</span>
+        </div>
+        <div class="hero-chat-body">
+          <div class="hero-chat-messages">
+            <div class="hm-wrap user">
+              <div class="hm u"><span class="hm-label">User</span>Collect new leads, update the CRM, and send the end-of-day report to the team.</div>
+            </div>
+            <div class="hm-wrap bot">
+              <div class="chat-logo" aria-hidden="true" style="overflow:hidden">
+                <img src="./img/logo1_clean.png" alt="Joly AI" style="width:100%;height:100%;object-fit:cover">
+              </div>
+              <div class="hm a"><span class="hm-label">Joly</span>Done. I categorized 42 leads, updated the CRM, and emailed the daily report to the manager.</div>
+            </div>
+          </div>
+          <div class="hero-chat-input">
+            <div class="hero-input-box">Type a message for Joly...</div>
+            <button class="hero-send-btn" type="button">Send</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="demo-section" id="solution">
+  <div class="container">
+    <div class="section-panel reveal">
+      <div class="section-top">
+        <div class="section-badge">Simple to launch</div>
+        <h2 class="section-title">3 things your business needs<br>to start fast</h2>
+        <p class="section-subtitle">Connect Joly to your current apps and automate repetitive tasks in minutes.</p>
+      </div>
+      <div class="solution-grid">
+        <article class="solution-card">
+          <div class="solution-img-box">
+            <img src="./img/capture_final.png" alt="Capture & route">
+          </div>
+          <div class="solution-kicker">Capture</div>
+          <h4>Capture & route</h4>
+          <p>No more manual request sorting.</p>
+        </article>
+        <article class="solution-card">
+          <div class="solution-img-box">
+            <img src="./img/automate_final.png" alt="Automate ops">
+          </div>
+          <div class="solution-kicker">Automate</div>
+          <h4>Automate ops</h4>
+          <p>Auto-sync CRM and update tasks.</p>
+        </article>
+        <article class="solution-card">
+          <div class="solution-img-box">
+            <img src="./img/measure_final.png" alt="Measure outcomes">
+          </div>
+          <div class="solution-kicker">Measure</div>
+          <h4>Measure outcomes</h4>
+          <p>Real-time performance tracking.</p>
+        </article>
+      </div>
+      <div class="solution-proof">
+        <p>Standardize and scale your workflow with minimum effort.</p>
+        <div>
+          <strong>-70%</strong>
+          <span>Workflow effort</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section" id="cta">
+  <div class="container">
+    <div class="section-top reveal">
+      <div class="section-badge">Quick contact</div>
+      <h2 class="section-title">Send your email to get<br>the right recommendation.</h2>
+      <p class="section-subtitle">Get a custom automation plan for your business.</p>
+    </div>
+    <div class="email-card reveal">
+      <form class="email-form">
+        <input class="email-input" type="email" placeholder="Enter your work email" required aria-label="Work email">
+        <button type="submit" class="btn btn-dark btn-xl">Send Email</button>
+      </form>
+      <p class="email-note">No spam. Only relevant recommendations.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer-dark">
+  <div class="container footer-bottom">© 2026 Joly AI. All rights reserved.</div>
+</footer>
+
+<script src="./src/js/09_neural.js" defer></script>
+    <script src="./src/js/tracking.js" defer></script>
+</body>
+</html>
